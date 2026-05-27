@@ -2,6 +2,8 @@
 
 `kevo-skills` is the source hub for reusable agent skills published from this GitHub repository. Each top-level folder is an individual skill package, while the repo itself is the public source surface used by `skills.sh`.
 
+The skills in this hub are meant to be installed into a project when that best matches their purpose. `context-guidelines` is the current example: it is designed to shape repository instruction files that belong with the target project.
+
 ## Current Skills
 
 | Skill | Purpose | Status |
@@ -17,6 +19,8 @@ npx skills add https://github.com/kevod1997/kevo-skills --skill context-guidelin
 ```
 
 This repo is intentionally structured so future skills can be installed the same way, by changing only the `--skill` value.
+
+For `context-guidelines`, the intended mode is project scope. It is not meant to be treated as a personal global preference package.
 
 ## Package Convention
 
@@ -45,5 +49,7 @@ Keep optional directories only when the skill actually needs them. Avoid wrapper
 ## Publishing Notes
 
 This repo is the source hub, not a monolithic product site and not a per-skill standalone repo by default. Skills should stay easy to extract, version, and publish on their own, while the default public install path remains this hub.
+
+Public docs should describe the right scope for each skill. For `context-guidelines`, that means installation into the target project rather than a global user-level install.
 
 `skills.sh.json` is not needed yet. It only customizes how the repo page is grouped on `skills.sh`, which becomes useful once the hub contains several public skills.

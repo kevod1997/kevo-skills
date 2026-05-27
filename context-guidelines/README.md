@@ -2,6 +2,8 @@
 
 `context-guidelines` is a reusable skill for creating, refactoring, and auditing repository-level agent instruction files such as `AGENTS.md`, `CLAUDE.md`, and `.cursorrules`.
 
+This skill is meant to be installed at the project level, because it works on instruction surfaces that belong to a specific repository.
+
 ## What It Solves
 
 Repository instruction files often drift into a mix of durable context, temporary task notes, duplicated rules, and harness-specific behavior. This skill keeps those files concise and reusable by treating them as shared memory surfaces for coding agents.
@@ -22,9 +24,9 @@ Use this skill when you need to:
 - `README.md`: human-facing overview and publication context
 - `agents/openai.yaml`: UI metadata for Codex-compatible skill surfaces
 
-## Install From The Hub
+## Install In A Project
 
-Primary install path:
+Install the skill from this hub into the target project:
 
 ```bash
 npx skills add https://github.com/kevod1997/kevo-skills --skill context-guidelines
@@ -32,9 +34,7 @@ npx skills add https://github.com/kevod1997/kevo-skills --skill context-guidelin
 
 `context-guidelines` lives inside the `kevo-skills` source hub, but it is still installable as an individual skill through `skills.sh`.
 
-## Manual Consume Option
-
-If you want to install it manually, copy the `context-guidelines/` folder into a skills directory such as `$CODEX_HOME/skills`. The folder is intentionally self-contained so it can still be extracted without an extra wrapper directory.
+Project scope is the intended mode for this skill. It is designed to help create, refactor, and synchronize instruction files that should live with the repository being worked on, not as a user-wide global preference.
 
 ## Maintenance
 
