@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context Guidelines"
+  short_description: "Design and sync agent instruction files"
+  default_prompt: "Use $context-guidelines to create or refactor concise repository instruction files and keep shared guidance aligned across AGENTS.md, CLAUDE.md, and similar files."
